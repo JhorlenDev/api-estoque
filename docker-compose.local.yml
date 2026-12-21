@@ -1,0 +1,7 @@
+# Local development override. Do not use this file for deployment.
+services:
+  sigest-api:
+    ports:
+      - "0.0.0.0:8003:8000"
+    environment:
+      DJANGO_SETTINGS_MODULE: config.local_settings

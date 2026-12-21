@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.photo-dev/
+*.sqlite3*
+.env
+.env.*
+!*.example
+# Original settings may contain secrets. Do not commit without sanitizing.
+config/settings.py
+
+.private-photos/
